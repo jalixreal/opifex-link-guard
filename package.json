@@ -1,0 +1,24 @@
+{
+  "name": "opifex-link-guard",
+  "version": "1.0.0",
+  "description": "OPİFEX LINK GUARD - Şüpheli linklerin yönlendirme zincirini, punycode/homograph hilelerini ve risk skorunu inceleyen CLI",
+  "main": "opifex_link_guard.js",
+  "bin": {
+    "opifex-link-guard": "./opifex_link_guard.js"
+  },
+  "scripts": {
+    "start": "node opifex_link_guard.js"
+  },
+  "keywords": [
+    "security",
+    "phishing",
+    "url",
+    "punycode",
+    "cli",
+    "opifex"
+  ],
+  "author": "jalixreal",
+  "homepage": "https://opifex.com.tr/",
+  "license": "MIT",
+  "type": "commonjs"
+}
